@@ -1,0 +1,13 @@
+
+VM (VM.h): 
+  Handles the actual main loop with opcodes
+Object (Object.h): 
+  Provides a handle with a type code and a pointer to the object data
+ObjectFrame (Object.h):
+  A list of: 
+    1. type codes (for typing) sequential data portions,
+    2. indices (for accessing data portions by index in O(1) time)
+    3. A raw data sequence (filled with object data)
+  Use GetObject(index) to get an Object handle (see above)
+  Currently only primitives and their arrays have a type ID, and can be used in ObjectFrames (128 array max)
+  
