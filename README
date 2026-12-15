@@ -1,0 +1,15 @@
+Compiling: Simply use "g++ -O2" with the milc.cpp, mivm.cpp, and mirun.cpp
+
+milc.cpp: the compiler, creates a binary file that can be executed by the runtime compiled from mivm.cpp
+mivm.cpp: the runtime, executes binary files compiled using the compiler made from milc.cpp
+mirun.cpp: A compiler and runtime, takes .mi human readable source files, compiles them and immediately executes the compiled code
+
+milc [-O0] Filename [Output]
+//  Output defaults to SMData.bin (what the VM loads), -O0 turns off the Optimizer
+
+mivm [Binary]  
+// Binary defaults to SMData.bin
+
+mirun [-O0] Filename
+//  Compiles the program and runs it straight away (no binary file is written),
+//  -O0 turns off the Optimizer
